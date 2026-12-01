@@ -47,6 +47,15 @@ WHERE github = 'HamseMoismaila';
 
 ---
 
+### Research Interests
+
+- **Healthcare & Supply Chain Decision Support:** Multi-horizon time-series forecasting, stochastic inventory optimization under lead-time uncertainty, and perishable (FEFO) control in emerging markets.
+- **Knowledge Graphs & Low-Resource Retrieval:** Multilingual knowledge graphs and hybrid GraphRAG architectures for grounded, citation-faithful retrieval.
+- **Geospatial Machine Learning:** Satellite/Earth-observation features and spatial modeling for urban and environmental analytics.
+- **Trustworthy & Glass-Box AI Systems:** Interpretable models, rigorous out-of-sample evaluation, and simulation-backed benchmarking (`N = 30` CRN).
+
+---
+
 ### Featured Systems
 
 | Project | Domain | What It Does | Stack |
