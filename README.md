@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Hamse Mohamed Ismail 👋</h1>
 <p align="center">
-  <strong>Data Scientist · Data Engineer · AI Systems Builder</strong><br/>
-  <em>Turning messy ERP exports, 40% null columns, and 90-day supply chain delays into decisions that actually hold up in production.</em>
+  <strong>Building Data-Driven Systems · Applied ML, Pipelines & Decision Support</strong><br/>
+  <em>Turning messy ERP exports, 40% null columns, and 90-day supply chain delays into decisions that actually hold up.</em>
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@ SELECT
   name,
   focus,
   current_obsession,
-  favorite_excuse
-FROM engineers
+  allergic_to
+FROM builders
 WHERE github = 'HamseMoismaila';
 ```
 
@@ -29,7 +29,7 @@ WHERE github = 'HamseMoismaila';
 | field                 | value                                                 |
 +-----------------------+-------------------------------------------------------+
 | name                  | Hamse Mohamed Ismail                                  |
-| focus                 | Applied ML, Data Engineering, Decision Support Systems|
+| focus                 | Applied ML, Data Pipelines, Decision Support Systems  |
 | current_obsession     | Time-series forecasting, DuckDB, GraphRAG, Geospatial |
 | allergic_to           | SELECT *, silent NaNs, and "final_v2_REAL_final.xlsx" |
 | glass_box_rule        | If I can't explain the math, it doesn't ship          |
@@ -91,5 +91,5 @@ WHERE github = 'HamseMoismaila';
 ---
 
 <p align="center">
-  <sub>Open to data engineering, applied ML, and healthcare/supply-chain AI collaborations · <code>--no-nulls-left-behind</code></sub>
+  <sub>Open to data, applied ML, and healthcare/supply-chain collaborations · <code>--no-nulls-left-behind</code></sub>
 </p>
