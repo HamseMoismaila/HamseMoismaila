@@ -68,6 +68,30 @@ WHERE github = 'HamseMoismaila';
 
 ---
 
+### HamzeOS — Personal Agentic Workflows & Skills
+
+Outside individual projects, I maintain **HamzeOS**, a personal terminal-native AI workspace powered by **Antigravity skills**, multi-agent swarms, model-difficulty routing, and an Obsidian knowledge vault:
+
+| Skill / Workflow | What It Automates |
+| :--- | :--- |
+| `ai-engineering` | Multi-agent orchestration, GraphRAG/RAG harnesses, LLM evaluation & model routing |
+| `data-engineering` | ETL/ELT architecture, dimensional warehouse schemas, dbt models & data quality contracts |
+| `builder-projects` | PRDs, MVP scoping, system architecture specs & iterative full-stack prototyping |
+| `learning-research` | Source-verified literature reviews, first-principles study roadmaps & research synthesis |
+| `vault-manager` | Automated Obsidian PKM taxonomy, Zettelkasten linking & context-budget auditing |
+
+---
+
+### Top Engineering, Data & AI Repos I Follow
+
+Curated open-source projects and engineering references that shape how I build:
+
+- **Data & Pipelines:** [duckdb/duckdb](https://github.com/duckdb/duckdb) · [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) · [DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) · [tiangolo/fastapi](https://github.com/tiangolo/fastapi)
+- **Forecasting & Applied ML:** [dmlc/xgboost](https://github.com/dmlc/xgboost) · [facebook/prophet](https://github.com/facebook/prophet) · [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast)
+- **Agentic AI & Knowledge Graphs:** [google/adk-python](https://github.com/google/adk-python) · [microsoft/graphrag](https://github.com/microsoft/graphrag) · [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
+
+---
+
 ### Stack & Tools
 
 <p>
