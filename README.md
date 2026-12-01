@@ -1,1 +1,95 @@
-Hamza
+<h1 align="center">Hi, I'm Hamse Mohamed Ismail 👋</h1>
+<p align="center">
+  <strong>Data Scientist · Data Engineer · AI Systems Builder</strong><br/>
+  <em>Turning messy ERP exports, 40% null columns, and 90-day supply chain delays into decisions that actually hold up in production.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data_Cleaning-80%25_of_my_life-0C3B66?style=flat-square" alt="Data Cleaning" />
+  <img src="https://img.shields.io/badge/Modeling-15%25-2F8F7F?style=flat-square" alt="Modeling" />
+  <img src="https://img.shields.io/badge/Explaining_Why_MAPE_Exploded-5%25-475569?style=flat-square" alt="MAPE" />
+</p>
+
+---
+
+### `SELECT * FROM hamse WHERE status = 'building';`
+
+```sql
+SELECT
+  name,
+  focus,
+  current_obsession,
+  favorite_excuse
+FROM engineers
+WHERE github = 'HamseMoismaila';
+```
+
+```text
++-----------------------+-------------------------------------------------------+
+| field                 | value                                                 |
++-----------------------+-------------------------------------------------------+
+| name                  | Hamse Mohamed Ismail                                  |
+| focus                 | Applied ML, Data Engineering, Decision Support Systems|
+| current_obsession     | Time-series forecasting, DuckDB, GraphRAG, Geospatial |
+| allergic_to           | SELECT *, silent NaNs, and "final_v2_REAL_final.xlsx" |
+| glass_box_rule        | If I can't explain the math, it doesn't ship          |
++-----------------------+-------------------------------------------------------+
+```
+
+---
+
+### What I Actually Do
+
+- **Rescuing data from spreadsheets:** Moving real-world operational records out of manual Excel files and passive ERPs into **DuckDB**, **SQL**, **FastAPI**, and reproducible ML pipelines.
+- **Building glass-box decision systems:** Because *"the black-box model said so"* is not a valid reason to order \$80,000 of essential medicines on a 90-day sea freight lead time.
+- **Designing for emerging-market reality:** Modeling intermittent demand, right-skewed port delays, low-resource retrieval, and geospatial intelligence where textbook assumptions break on day one.
+- **Testing before flexing:** Rolling-origin validation, Common Random Numbers ($N = 30$) simulations, and 95% confidence intervals — no random `train_test_split` on time series here.
+
+---
+
+### Featured Systems
+
+| Project | Domain | What It Does | Stack |
+| :--- | :--- | :--- | :--- |
+| **[PharmaFlow-DSS](https://github.com/HamseMoismaila/PharmaFlow-DSS)** | Healthcare Supply Chain | Data-driven pharmaceutical forecasting, combined-variance safety stock ($SS$/$ROP$), FEFO expiry risk matrix, and $N=30$ CRN policy simulation on top of Odoo ERP exports. | `Python` `FastAPI` `DuckDB` `React` `TypeScript` |
+| **[SahanAI_Hargeisa](https://github.com/HamseMoismaila/SahanAI_Hargeisa)** | Geospatial ML | Geospatial intelligence and machine learning for urban land valuation in Hargeisa, Somaliland. | `Python` `GIS` `ML` `Geospatial` |
+| **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
+| **[ChurnLens-ML](https://github.com/HamseMoismaila/ChurnLens-ML)** | Predictive Analytics | End-to-end telecom subscriber retention, unsupervised K-Means segmentation, and PCA subspace compression pipeline. | `Python` `Scikit-learn` `Pandas` |
+| **[AirScope-MY](https://github.com/HamseMoismaila/AirScope-MY)** | Environmental Telemetry | Telemetry QA, multivariate dispersion modeling, and interactive explorer for Peninsular Malaysia air quality. | `Python` `JavaScript` `Data Viz` |
+
+---
+
+### Stack & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0C3B66?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-0C3B66?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/DuckDB-1E293B?style=flat-square&logo=duckdb&logoColor=FFF000" />
+  <img src="https://img.shields.io/badge/Pandas-0C3B66?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-0C3B66?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-2F8F7F?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-2F8F7F?style=flat-square" />
+  <img src="https://img.shields.io/badge/FastAPI-2F8F7F?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-1E293B?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/BigQuery-1E293B?style=flat-square&logo=googlebigquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Airflow-1E293B?style=flat-square&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-1E293B?style=flat-square&logo=dbt&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+---
+
+### Laws of Data I Live By
+
+1. **Torture the data long enough and it will confess to anything** — so always use out-of-sample validation.
+2. **A clean pipeline beats a fancy model** on broken inputs every single time.
+3. **Never trust a 99.8% accuracy score** until you check for target leakage.
+4. **If your dashboard needs a 20-minute explanation**, it's not a decision support system — it's modern art.
+
+---
+
+<p align="center">
+  <sub>Open to data engineering, applied ML, and healthcare/supply-chain AI collaborations · <code>--no-nulls-left-behind</code></sub>
+</p>
