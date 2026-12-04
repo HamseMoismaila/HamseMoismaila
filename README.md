@@ -49,8 +49,9 @@ WHERE github = 'HamseMoismaila';
 
 ### Research Interests
 
+- **Multi-Agent LLM Reliability & Context Isolation:** Controlled ablation of context isolation vs. verification gating, cascading error propagation, and parametrically blinded counterfactual evaluation (`IsoBench`).
+- **Knowledge Graphs & Low-Resource Retrieval:** Multilingual knowledge graphs and hybrid GraphRAG architectures for grounded, citation-faithful retrieval (`QuranGraph`).
 - **Healthcare & Supply Chain Decision Support:** Multi-horizon time-series forecasting, stochastic inventory optimization under lead-time uncertainty, and perishable (FEFO) control in emerging markets.
-- **Knowledge Graphs & Low-Resource Retrieval:** Multilingual knowledge graphs and hybrid GraphRAG architectures for grounded, citation-faithful retrieval.
 - **Geospatial Machine Learning:** Satellite/Earth-observation features and spatial modeling for urban and environmental analytics.
 - **Trustworthy & Glass-Box AI Systems:** Interpretable models, rigorous out-of-sample evaluation, and simulation-backed benchmarking (`N = 30` CRN).
 
@@ -60,9 +61,10 @@ WHERE github = 'HamseMoismaila';
 
 | Project | Domain | What It Does | Stack |
 | :--- | :--- | :--- | :--- |
+| **[IsoBench](https://github.com/HamseMoismaila/IsoBench)** | Multi-Agent LLM Eval | Zero-dependency Python evaluation harness and 75-question parametrically blinded counterfactual dataset ($P(\text{Knowledge}\mid\text{Pretraining})=0$) decoupling context isolation from verification gating in multi-agent LLMs. | `Python` `Multi-Agent LLMs` `RAG` `Eval` |
+| **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
 | **[PharmaFlow-DSS](https://github.com/HamseMoismaila/PharmaFlow-DSS)** | Healthcare Supply Chain | Data-driven pharmaceutical forecasting, combined-variance safety stock ($SS$/$ROP$), FEFO expiry risk matrix, and $N=30$ CRN policy simulation on top of Odoo ERP exports. | `Python` `FastAPI` `DuckDB` `React` `TypeScript` |
 | **[SahanAI_Hargeisa](https://github.com/HamseMoismaila/SahanAI_Hargeisa)** | Geospatial ML | Geospatial intelligence and machine learning for urban land valuation in Hargeisa, Somaliland. | `Python` `GIS` `ML` `Geospatial` |
-| **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
 | **[ChurnLens-ML](https://github.com/HamseMoismaila/ChurnLens-ML)** | Predictive Analytics | End-to-end telecom subscriber retention, unsupervised K-Means segmentation, and PCA subspace compression pipeline. | `Python` `Scikit-learn` `Pandas` |
 | **[AirScope-MY](https://github.com/HamseMoismaila/AirScope-MY)** | Environmental Telemetry | Telemetry QA, multivariate dispersion modeling, and interactive explorer for Peninsular Malaysia air quality. | `Python` `JavaScript` `Data Viz` |
 
