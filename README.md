@@ -70,17 +70,9 @@ WHERE github = 'HamseMoismaila';
 
 ---
 
-### HamzeOS — Personal Agentic Workflows & Skills
-
-Outside individual projects, I maintain **HamzeOS**, a personal terminal-native AI workspace powered by **Antigravity skills**, multi-agent swarms, model-difficulty routing, and an Obsidian knowledge vault:
-
-| Skill / Workflow | What It Automates |
-| :--- | :--- |
-| `ai-engineering` | Multi-agent orchestration, GraphRAG/RAG harnesses, LLM evaluation & model routing |
-| `data-engineering` | ETL/ELT architecture, dimensional warehouse schemas, dbt models & data quality contracts |
-| `builder-projects` | PRDs, MVP scoping, system architecture specs & iterative full-stack prototyping |
-| `learning-research` | Source-verified literature reviews, first-principles study roadmaps & research synthesis |
-| `vault-manager` | Automated Obsidian PKM taxonomy, Zettelkasten linking & context-budget auditing |
+<p align="center">
+  <img src="./assets/pipeline-flow.svg" alt="Animated Data-to-Decision Pipeline: Raw Sources -> QA & Pipeline -> Model & Eval -> Decisions" width="100%" />
+</p>
 
 ---
 
