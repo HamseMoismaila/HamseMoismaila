@@ -70,17 +70,17 @@ WHERE github = 'HamseMoismaila';
 
 ---
 
-### HamzeOS — Personal Agentic Workflows & Skills
+### How I Validate & Ship
 
-Outside individual projects, I maintain **HamzeOS**, a personal terminal-native AI workspace powered by **Antigravity skills**, multi-agent swarms, model-difficulty routing, and an Obsidian knowledge vault:
+Every project follows the same baseline discipline before anything leaves my machine:
 
-| Skill / Workflow | What It Automates |
+| Stage | Practice |
 | :--- | :--- |
-| `ai-engineering` | Multi-agent orchestration, GraphRAG/RAG harnesses, LLM evaluation & model routing |
-| `data-engineering` | ETL/ELT architecture, dimensional warehouse schemas, dbt models & data quality contracts |
-| `builder-projects` | PRDs, MVP scoping, system architecture specs & iterative full-stack prototyping |
-| `learning-research` | Source-verified literature reviews, first-principles study roadmaps & research synthesis |
-| `vault-manager` | Automated Obsidian PKM taxonomy, Zettelkasten linking & context-budget auditing |
+| **Data Quality** | Schema checks, null/jitter diagnostics & outlier audits before modeling (`AirScope-MY`, `PharmaFlow-DSS`) |
+| **Leakage Control** | Rolling-origin time splits & spatial `GroupKFold` — never random splits on correlated data (`SahanAI_Hargeisa`) |
+| **Statistical Rigor** | Paired exact tests, bootstrap 95% CIs & Common Random Numbers ($N = 30$) simulations (`IsoBench`, `PharmaFlow-DSS`) |
+| **Reproducibility** | Versioned configs, deterministic seeds, DuckDB/SQLite pipelines & runnable test suites |
+| **Explainability** | Glass-box baselines and error analysis before scaling model complexity |
 
 ---
 
