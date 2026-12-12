@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/hamse-mohamed-ds-101410243/"><img src="https://img.shields.io/badge/LinkedIn-Hamse%20Mohamed-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hamze2778@gmail.com"><img src="https://img.shields.io/badge/Email-hamze2778%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Data_Cleaning-80%25_of_my_life-0C3B66?style=flat-square" alt="Data Cleaning" />
   <img src="https://img.shields.io/badge/Modeling-15%25-2F8F7F?style=flat-square" alt="Modeling" />
   <img src="https://img.shields.io/badge/Explaining_Why_MAPE_Exploded-5%25-475569?style=flat-square" alt="MAPE" />
