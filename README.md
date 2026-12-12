@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Hamse 👋</h1>
 <p align="center">
-  <strong>Building Data-Driven Systems · Applied ML, Pipelines & Decision Support</strong><br/>
-  <em>Turning messy ERP exports, 40% null columns, and 90-day supply chain delays into decisions that actually hold up.</em>
+  <strong>Applied AI, GeoAI &amp; Data Systems</strong><br/>
+  <em>Designing reproducible pipelines, rigorous evaluations, and interpretable models for real-world decisions.</em>
 </p>
 
 <p align="center">
