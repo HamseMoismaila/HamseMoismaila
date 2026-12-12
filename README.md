@@ -59,16 +59,14 @@ WHERE github = 'HamseMoismaila';
 
 ### Featured Systems
 
-| Project | Domain | Build | What It Does | Stack |
+| Project | Domain | Type | What It Does | Stack |
 | :--- | :--- | :--- | :--- | :--- |
-| **[SahanAI_Hargeisa](https://github.com/HamseMoismaila/SahanAI_Hargeisa)** | GeoAI & Spatio-Temporal ML | `Manual` | Multi-temporal Sentinel-2 L2A STAC COGs ($\Delta\text{NDBI}$), NASA SRTM D8 hydrology, 39 Uber H3 Res-8 hexagons, 3-Fold Spatial `GroupKFold` XGBoost, and FastAPI + CesiumJS 3D WebGIS for urban sprawl and flash-flood exposure. | `Python` `GEE/STAC` `Uber H3` `XGBoost` `CesiumJS` |
-| **[IsoBench](https://github.com/HamseMoismaila/IsoBench)** | Multi-Agent LLM Eval | `Manual` | Zero-dependency Python evaluation harness and 75-question parametrically blinded counterfactual dataset ($P(\text{Knowledge}\mid\text{Pretraining})=0$) decoupling context isolation from verification gating in multi-agent LLMs. | `Python` `Multi-Agent LLMs` `RAG` `Eval` |
-| **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | `Manual` | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
-| **[AirScope-MY](https://github.com/HamseMoismaila/AirScope-MY)** | Spatial Telemetry & Env QA | `🤖 AI-Agent` | 6-stage telemetry QA, roving station/coordinate jitter diagnostics, multivariate dispersion ANOVA, and zero-dependency SVG/JS spatial explorer for Peninsular Malaysia air quality. | `Python` `SciPy` `Spatial QA` `SVG/JS` |
-| **[PharmaFlow-DSS](https://github.com/HamseMoismaila/PharmaFlow-DSS)** | Healthcare Supply Chain | `Manual` | Data-driven pharmaceutical forecasting, combined-variance safety stock ($SS$/$ROP$), FEFO expiry risk matrix, and $N=30$ CRN policy simulation on top of Odoo ERP exports. | `Python` `FastAPI` `DuckDB` `React` `TypeScript` |
-| **[ChurnLens-ML](https://github.com/HamseMoismaila/ChurnLens-ML)** | Predictive Analytics | `Manual` | End-to-end telecom subscriber retention, unsupervised K-Means segmentation, and PCA subspace compression pipeline. | `Python` `Scikit-learn` `Pandas` |
-
-<sub>**Build legend:** `Manual` = written directly · `🤖 AI-Agent` = built with AI coding agent assistance (reviewed & validated manually).</sub>
+| **[SahanAI_Hargeisa](https://github.com/HamseMoismaila/SahanAI_Hargeisa)** | GeoAI & Spatio-Temporal ML | `Research` | Multi-temporal Sentinel-2 L2A STAC COGs ($\Delta\text{NDBI}$), NASA SRTM D8 hydrology, 39 Uber H3 Res-8 hexagons, 3-Fold Spatial `GroupKFold` XGBoost, and FastAPI + CesiumJS 3D WebGIS for urban sprawl and flash-flood exposure. | `Python` `GEE/STAC` `Uber H3` `XGBoost` `CesiumJS` |
+| **[IsoBench](https://github.com/HamseMoismaila/IsoBench)** | Multi-Agent LLM Eval | `Working Paper` | Zero-dependency Python evaluation harness and 75-question parametrically blinded counterfactual dataset ($P(\text{Knowledge}\mid\text{Pretraining})=0$) decoupling context isolation from verification gating in multi-agent LLMs. | `Python` `Multi-Agent LLMs` `RAG` `Eval` |
+| **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | `Benchmark` | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
+| **[AirScope-MY](https://github.com/HamseMoismaila/AirScope-MY)** | Spatial Telemetry & Env QA | `QA & Explorer` | 6-stage telemetry QA, roving station/coordinate jitter diagnostics, multivariate dispersion ANOVA, and zero-dependency SVG/JS spatial explorer for Peninsular Malaysia air quality. | `Python` `SciPy` `Spatial QA` `SVG/JS` |
+| **[PharmaFlow-DSS](https://github.com/HamseMoismaila/PharmaFlow-DSS)** | Healthcare Supply Chain | `B.Sc. Thesis` | Data-driven pharmaceutical forecasting, combined-variance safety stock ($SS$/$ROP$), FEFO expiry risk matrix, and $N=30$ CRN policy simulation on top of Odoo ERP exports. | `Python` `FastAPI` `DuckDB` `React` `TypeScript` |
+| **[ChurnLens-ML](https://github.com/HamseMoismaila/ChurnLens-ML)** | Predictive Analytics | `ML Pipeline` | End-to-end telecom subscriber retention, unsupervised K-Means segmentation, and PCA subspace compression pipeline. | `Python` `Scikit-learn` `Pandas` |
 
 ---
 
