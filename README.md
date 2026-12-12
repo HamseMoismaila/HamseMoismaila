@@ -66,10 +66,6 @@ WHERE github = 'HamseMoismaila';
 | **[QuranGraph](https://github.com/HamseMoismaila/QuranGraph)** | Knowledge Graphs / RAG | Multilingual Knowledge Graph and Hybrid GraphRAG baseline for cross-lingual, low-resource text retrieval. | `Python` `GraphRAG` `SQLite` `NLP` |
 | **[AirScope-MY](https://github.com/HamseMoismaila/AirScope-MY)** | Spatial Telemetry & Env QA | 6-stage telemetry QA, roving station/coordinate jitter diagnostics, multivariate dispersion ANOVA, and zero-dependency SVG/JS spatial explorer for Peninsular Malaysia air quality. | `Python` `SciPy` `Spatial QA` `SVG/JS` |
 | **[PharmaFlow-DSS](https://github.com/HamseMoismaila/PharmaFlow-DSS)** | Healthcare Supply Chain | Data-driven pharmaceutical forecasting, combined-variance safety stock ($SS$/$ROP$), FEFO expiry risk matrix, and $N=30$ CRN policy simulation on top of Odoo ERP exports. | `Python` `FastAPI` `DuckDB` `React` `TypeScript` |
-| **[ChurnLens-ML](https://github.com/HamseMoismaila/ChurnLens-ML)** | Predictive Analytics | End-to-end telecom subscriber retention, unsupervised K-Means segmentation, and PCA subspace compression pipeline. | `Python` `Scikit-learn` `Pandas` |
-| **[secure-data-pipeline](https://github.com/HamseMoismaila/secure-data-pipeline)** | Data Engineering & Audit | Privacy-bounded CSV ingestion pipeline combining local dataset profiling, structured Gemini API extraction, and a deterministic row-count and sum reconciliation verification gate. | `Python` `Gemini API` `ETL` `Validation` |
-| **[insightflow-ai](https://github.com/HamseMoismaila/insightflow-ai)** | Automated Analytics | Interactive CSV/Excel profiling app featuring drag-and-drop ingestion, statistical distribution checks, data signal alerts, dynamic charts, and AI-driven recommendations. | `TypeScript` `Analytics` `Profiling` |
-| **[endtoendML](https://github.com/HamseMoismaila/endtoendML)** | Public Sector ML | End-to-end DOSM Malaysia Labour Force Survey pipeline classifying quarterly state-level unemployment risk with feature engineering, multi-model evaluation, and an interactive dashboard. | `Python` `Scikit-learn` `Dashboard` |
 
 ---
 
