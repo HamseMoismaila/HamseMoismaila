@@ -126,6 +126,16 @@ Curated open-source projects and engineering references that shape how I build:
 
 ---
 
+### 5 Stages of Debugging a Broken Pipeline
+
+1. **Denial:** *"The model is fine, maybe the real world just drifted."*
+2. **Anger:** *"Who put `'N/A'`, `'null'`, and `' '` in the same float column?"*
+3. **Bargaining:** *"If I `dropna()` quietly, maybe nobody notices."*
+4. **Depression:** *"Why is validation $R^2 = -4.2$?"*
+5. **Acceptance:** *It was a timezone bug the entire time.*
+
+---
+
 <p align="center">
   <sub>Open to data, applied ML, and healthcare/supply-chain collaborations · <code>--no-nulls-left-behind</code></sub>
 </p>
